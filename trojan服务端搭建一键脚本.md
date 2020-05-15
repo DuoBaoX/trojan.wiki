@@ -22,8 +22,12 @@
 
 注意：如果提示SELinux状态问题，请按要求输入Y重启VPS，然后再执行本脚本，否则可能https证书申请出错
 
-curl -O https://raw.githubusercontent.com/atrandys/trojan/master/trojan_mult.sh && chmod + x trojan_mult.sh && ./trojan_mult.sh另外建议安装bbr，进行网络共享，以下脚本安装，建议用原版bbr加速，不多余述了
+curl -O https://raw.githubusercontent.com/DuoBaoX/trojan/master/trojan_mult.sh && chmod + x trojan_mult.sh && ./trojan_mult.sh
 
-cd / usr / src && wget -N --no-check-certificate“ https://raw.githubusercontent.com/chiakge/Linux-NetSpeed/master/tcp.sh ” && chmod + x tcp.sh && ./tcp .sh二，下载Windows客户端安装完成后，会展示一条下载地址，复制地址，并下载下来即可。
+另外建议安装bbr，进行网络共享，以下脚本安装，建议用原版bbr加速，不多余述了
+
+cd / usr / src && wget -N --no-check-certificate“ https://raw.githubusercontent.com/DuoBaoX/Linux-NetSpeed/master/tcp.sh ” && chmod + x tcp.sh && ./tcp .sh
+
+二，下载Windows客户端安装完成后，会展示一条下载地址，复制地址，并下载下来即可。
 
 如果你真的忘记下载了，那么进入/ usr / share / nginx / html /目录下，找到一个乱码文件夹，进入会见客户端文件，使用sftp下载下来即可。
